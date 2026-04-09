@@ -181,18 +181,24 @@ body {
     }
 
     .layout-two {
-        grid-template-columns: 1fr 2fr 1fr;
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "header"
+            "article"
+            "nav"
+            "aside"
+            "footer";
     }
 
     .slot {
         font-size: 1.7rem;
+        min-height: 44px;
     }
 
+    .slot-article { min-height: 180px; }
     .slot-nav,
     .slot-aside,
-    .slot-article {
-        min-height: 170px;
-    }
+    .slot-footer { min-height: 56px; }
 
-    .browser-bar, .browser-title { display: none; }
+    .browser-bar, .browser-title { display: none; }   
 }
